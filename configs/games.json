@@ -1,0 +1,51 @@
+{
+    "prsi": {
+        "name": "Prší",
+        "deck": "standard_32",
+        "players": {
+            "min": 2,
+            "max": 4
+        },
+        "start_cards": 4,
+        "rules": {
+            "special_cards": {
+                "7": {
+                    "action": "draw",
+                    "count": 2
+                },
+                "A": {
+                    "action": "skip"
+                },
+                "J": {
+                    "action": "choose_suit"
+                }
+            },
+            "bot": {
+                "enabled": true,
+                "behavior": "random"
+            }
+        }
+    },
+    "poker": {
+        "name": "Poker",
+        "deck": "standard_52",
+        "players": {
+            "min": 2,
+            "max": 6
+        },
+        "rules": {
+            "deal": 2,
+            "community_cards": 5,
+            "rounds": [
+                "preflop",
+                "flop",
+                "turn",
+                "river",
+                "showdown"
+            ],
+            "bot": {
+                "enabled": false
+            }
+        }
+    }
+}
