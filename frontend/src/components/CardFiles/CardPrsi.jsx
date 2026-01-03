@@ -1,14 +1,12 @@
 function CardPrsi({ card, onClick }) {
   if (!card) return null;
 
-  // card přijde např. jako "7♣" nebo "A♥"
   const rank = card.slice(0, -1);
   const suit = card.slice(-1);
 
-  // mapování Unicode znaků → názvy složek
   const suitMap = {
     "♥": "srdce",
-    "●": "kule",      // pokud backend posílá koule jako "●"
+    "●": "kule",
     "♣": "zaludy",
     "♦": "zelene"
   };
@@ -20,13 +18,17 @@ function CardPrsi({ card, onClick }) {
       src={`/cards_marias/${fileName}`}
       alt={card}
       onClick={onClick}
+      onError={(e) => {
+        e.target.src = "/cards_marias/back.svg"; // fallback, kdyby chyběla karta
+      }}
       style={{
         width: "80px",
         height: "120px",
         cursor: onClick ? "pointer" : "default",
         borderRadius: "8px",
         boxShadow: "2px 2px 5px rgba(0,0,0,0.3)",
-        margin: "4px"
+        margin: "4px",
+        background: "white"
       }}
     />
   );

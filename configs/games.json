@@ -22,7 +22,12 @@
             },
             "bot": {
                 "enabled": true,
-                "behavior": "random"
+                "strategies": [
+                    "random",
+                    "safe",
+                    "aggressive",
+                    "chaotic"
+                ]
             }
         }
     },
@@ -44,7 +49,8 @@
                 "showdown"
             ],
             "bot": {
-                "enabled": false
+                "enabled": false,
+                "strategies": []
             }
         }
     }
