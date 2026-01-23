@@ -1,0 +1,40 @@
+.game-card {
+    padding: 30px;
+    border-radius: 18px;
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.08),
+            rgba(255, 255, 255, 0.02));
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+.game-card h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.game-card p {
+    color: #cdd6ff;
+    margin-bottom: 16px;
+}
+
+.game-card small {
+    color: #9aa7ff;
+}
+
+.game-card button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    cursor: pointer;
+}

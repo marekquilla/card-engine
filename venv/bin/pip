@@ -1,4 +1,4 @@
-#!/home/mareq/bakalarska_prace/card_game_engine/card_game_engine/venv/bin/python3
+#!/home/mareq/bakalarska_prace/card_game_engine/card_game_engine/venv/bin/python
 # -*- coding: utf-8 -*-
 import re
 import sys

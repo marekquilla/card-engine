@@ -11,9 +11,11 @@
   will-change: filter;
   transition: filter 300ms;
 }
+
 .logo:hover {
   filter: drop-shadow(0 0 2em #646cffaa);
 }
+
 .logo.react:hover {
   filter: drop-shadow(0 0 2em #61dafbaa);
 }
@@ -22,6 +24,7 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -39,4 +42,48 @@
 
 .read-the-docs {
   color: #888;
+}
+
+.home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1b2240, #050814);
+  color: white;
+  text-align: center;
+}
+
+.home-icons {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.primary-btn {
+  margin-top: 24px;
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(90deg, #8f2eff, #3fa4ff);
+  color: white;
+  cursor: pointer;
+}
+
+.game-select {
+  padding: 48px;
+  color: white;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.game-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 16px;
 }

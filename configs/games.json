@@ -1,57 +1,95 @@
 {
-    "prsi": {
-        "name": "Prší",
-        "deck": "standard_32",
-        "players": {
-            "min": 2,
-            "max": 4
-        },
-        "start_cards": 4,
-        "rules": {
-            "special_cards": {
-                "7": {
-                    "action": "draw",
-                    "count": 2
-                },
-                "A": {
-                    "action": "skip"
-                },
-                "J": {
-                    "action": "choose_suit"
-                }
-            },
-            "bot": {
-                "enabled": true,
-                "strategies": [
-                    "random",
-                    "safe",
-                    "aggressive",
-                    "chaotic"
-                ]
-            }
-        }
+  "prsi": {
+    "name": "Prší",
+    "deck": "standard_32",
+    "players": {
+      "min": 2,
+      "max": 4
     },
-    "poker": {
-        "name": "Poker",
-        "deck": "standard_52",
-        "players": {
-            "min": 2,
-            "max": 6
+    "start_cards": 4,
+    "rules": {
+      "special_cards": {
+        "7": {
+          "action": "draw",
+          "count": 2
         },
-        "rules": {
-            "deal": 2,
-            "community_cards": 5,
-            "rounds": [
-                "preflop",
-                "flop",
-                "turn",
-                "river",
-                "showdown"
-            ],
-            "bot": {
-                "enabled": false,
-                "strategies": []
-            }
+        "A": {
+          "action": "skip"
+        },
+        "J": {
+          "action": "choose_suit"
         }
+      },
+      "bot": {
+        "enabled": true,
+        "strategies": [
+          "random",
+          "safe",
+          "aggressive",
+          "chaotic"
+        ]
+      }
     }
+  },
+  "poker": {
+    "name": "Poker",
+    "deck": "standard_52",
+    "players": {
+      "min": 2,
+      "max": 6
+    },
+    "rules": {
+      "deal": 2,
+      "community_cards": 5,
+      "rounds": [
+        "preflop",
+        "flop",
+        "turn",
+        "river",
+        "showdown"
+      ],
+      "bot": {
+        "enabled": false,
+        "strategies": []
+      }
+    }
+  },
+  "zoliky": {
+    "name": "Žolíky",
+    "deck": "standard_54_poker",
+    "players": {
+      "min": 2,
+      "max": 4
+    },
+    "start_cards": 12,
+    "rules": {
+      "open_points": 30,
+      "allow_draw_from_discard": true,
+      "joker_allowed_in_opening": false,
+      "bot": {
+        "enabled": true,
+        "strategies": [
+          "random"
+        ]
+      }
+    }
+  },
+  "war": {
+    "name": "War",
+    "deck": "standard_52",
+    "players": {
+      "min": 2,
+      "max": 2
+    },
+    "rules": {}
+  },
+  "blackjack": {
+    "name": "Blackjack",
+    "deck": "standard_52",
+    "players": {
+      "min": 1,
+      "max": 6
+    },
+    "rules": {}
+  }
 }

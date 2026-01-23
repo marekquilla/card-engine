@@ -1,0 +1,30 @@
+.game-select {
+    min-height: 100vh;
+    width: 100vw;
+    padding: 80px 60px;
+    box-sizing: border-box;
+    background: radial-gradient(circle at top,
+            #0f1b3d,
+            #070b1a 70%);
+    color: white;
+}
+
+.game-select-title {
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    color: #ff6ec7;
+    margin-bottom: 10px;
+}
+
+.game-select-subtitle {
+    text-align: center;
+    color: #9fb3ff;
+    margin-bottom: 60px;
+}
+
+.game-select-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+}
